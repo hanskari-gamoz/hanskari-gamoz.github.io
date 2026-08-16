@@ -494,6 +494,18 @@ section {
   border-color: var(--border-soft);
   box-shadow: 0 20px 40px -20px rgba(0,0,0,0.6), 0 0 0 1px rgba(201,151,75,0.08);
 }
+.game-card-link {
+  cursor: pointer;
+}
+.game-card-link:focus-visible {
+  border-radius: var(--radius-lg);
+  outline-offset: 5px;
+}
+.game-card-link:hover .btn-primary,
+.game-card-link:focus-visible .btn-primary {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -8px rgba(201, 151, 75, 0.7);
+}
 
 /* Image area at the top of each card.
    Drop your generated artwork into assets/img/games/ and point each
