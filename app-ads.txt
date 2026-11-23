@@ -1400,3 +1400,12 @@ onlinemediasolutions.com, 23120, RESELLER, b3868b187e4b6402
 ogury.com, 065d4ff5-a269-44be-9634-9d4d7af2dfc3, RESELLER
 e-planning.net, 6a7f877127485fdb, RESELLER, c1ba615865ed87b2
 bluexad.ai, 1996418805747683328, RESELLER
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
+adwmg.com, 159512, RESELLER, c9688a22012618e7
+triplelift.com, 8614, RESELLER, 6c33edb13117fd86
+appnexus.com, 17973, RESELLER, f5ab79cb980f11d1
+bold-win.com, 1013, RESELLER, 71746737d0bab951
+monetrix.ai, 10761, RESELLER
+start.io, 131192070, RESELLER
+playdigo.com, 1965, RESELLER
+my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
